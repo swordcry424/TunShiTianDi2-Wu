@@ -1,0 +1,329 @@
+{
+ "rate": 48000,
+ "effects": [
+  {
+   "id": 26,
+   "name": "光标移动",
+   "source_name": "光标移动",
+   "frames": 8,
+   "samples": 8786,
+   "address": "BD45",
+   "priority": 6
+  },
+  {
+   "id": 27,
+   "name": "走路碰壁",
+   "source_name": "走路碰壁",
+   "frames": 7,
+   "samples": 7987,
+   "address": "BD50",
+   "priority": 6
+  },
+  {
+   "id": 28,
+   "name": "打开宝箱",
+   "source_name": "打开宝箱",
+   "frames": 7,
+   "samples": 7987,
+   "address": "BD60",
+   "priority": 6
+  },
+  {
+   "id": 29,
+   "name": "获得宝物",
+   "source_name": "获得宝物",
+   "frames": 45,
+   "samples": 38338,
+   "address": "BD7A",
+   "priority": 7
+  },
+  {
+   "id": 30,
+   "name": "和敌人遭遇",
+   "source_name": "和敌人遭遇",
+   "frames": 154,
+   "samples": 125396,
+   "address": "BD97",
+   "priority": 21
+  },
+  {
+   "id": 31,
+   "name": "我方出招",
+   "source_name": "我方出招",
+   "frames": 8,
+   "samples": 8786,
+   "address": "BDE6",
+   "priority": 7
+  },
+  {
+   "id": 32,
+   "name": "敌出招",
+   "source_name": "敌出招",
+   "frames": 10,
+   "samples": 10383,
+   "address": "BDF6",
+   "priority": 7
+  },
+  {
+   "id": 33,
+   "name": "我方奋战出招",
+   "source_name": "我方奋战出招",
+   "frames": 22,
+   "samples": 19967,
+   "address": "BE0A",
+   "priority": 8
+  },
+  {
+   "id": 34,
+   "name": "敌奋战出招",
+   "source_name": "敌奋战出招",
+   "frames": 33,
+   "samples": 28753,
+   "address": "BE1E",
+   "priority": 8
+  },
+  {
+   "id": 35,
+   "name": "一代最终战短音",
+   "source_name": "1代最终战音乐",
+   "frames": 38,
+   "samples": 32747,
+   "address": "BE3B",
+   "priority": 7
+  },
+  {
+   "id": 36,
+   "name": "弓出招",
+   "source_name": "弓出招",
+   "frames": 22,
+   "samples": 19967,
+   "address": "BE64",
+   "priority": 7
+  },
+  {
+   "id": 37,
+   "name": "弓命中",
+   "source_name": "弓命中",
+   "frames": 10,
+   "samples": 10383,
+   "address": "BE7E",
+   "priority": 8
+  },
+  {
+   "id": 38,
+   "name": "弓奋战命中",
+   "source_name": "弓奋战命中",
+   "frames": 9,
+   "samples": 9584,
+   "address": "BE8E",
+   "priority": 8
+  },
+  {
+   "id": 39,
+   "name": "一般攻击命中",
+   "source_name": "一般攻击命中",
+   "frames": 18,
+   "samples": 16773,
+   "address": "BE99",
+   "priority": 8
+  },
+  {
+   "id": 40,
+   "name": "1代文字",
+   "source_name": "1代文字",
+   "frames": 3,
+   "samples": 4792,
+   "address": "BEB3",
+   "priority": 6
+  },
+  {
+   "id": 41,
+   "name": "文字",
+   "source_name": "文字",
+   "frames": 4,
+   "samples": 5591,
+   "address": "BEBE",
+   "priority": 6
+  },
+  {
+   "id": 42,
+   "name": "缩地计",
+   "source_name": "缩地计",
+   "frames": 161,
+   "samples": 130987,
+   "address": "BEC9",
+   "priority": 21
+  },
+  {
+   "id": 43,
+   "name": "地图切换",
+   "source_name": "地图切换",
+   "frames": 60,
+   "samples": 50318,
+   "address": "C009",
+   "priority": 7
+  },
+  {
+   "id": 44,
+   "name": "按确定",
+   "source_name": "按确定",
+   "frames": 24,
+   "samples": 21565,
+   "address": "C028",
+   "priority": 6
+  },
+  {
+   "id": 45,
+   "name": "无货可卖",
+   "source_name": "无货可卖",
+   "frames": 19,
+   "samples": 17571,
+   "address": "C03B",
+   "priority": 7
+  },
+  {
+   "id": 46,
+   "name": "滴铃一声（未知）",
+   "source_name": "滴铃一声（未知）",
+   "frames": 29,
+   "samples": 25558,
+   "address": "C058",
+   "priority": 7
+  },
+  {
+   "id": 47,
+   "name": "太鼓鸣金",
+   "source_name": "太鼓鸣金",
+   "frames": 19,
+   "samples": 17571,
+   "address": "C069",
+   "priority": 21
+  },
+  {
+   "id": 48,
+   "name": "火计",
+   "source_name": "火计",
+   "frames": 51,
+   "samples": 43130,
+   "address": "C084",
+   "priority": 7
+  },
+  {
+   "id": 49,
+   "name": "水计",
+   "source_name": "水计",
+   "frames": 41,
+   "samples": 35143,
+   "address": "C098",
+   "priority": 7
+  },
+  {
+   "id": 50,
+   "name": "石计",
+   "source_name": "石计",
+   "frames": 43,
+   "samples": 36740,
+   "address": "C0A9",
+   "priority": 7
+  },
+  {
+   "id": 51,
+   "name": "恢复",
+   "source_name": "恢复",
+   "frames": 83,
+   "samples": 68688,
+   "address": "C0C4",
+   "priority": 7
+  },
+  {
+   "id": 52,
+   "name": "策略使用",
+   "source_name": "策略使用",
+   "frames": 39,
+   "samples": 33545,
+   "address": "C14D",
+   "priority": 7
+  },
+  {
+   "id": 53,
+   "name": "走入沼泽、火中",
+   "source_name": "走入沼泽、火中",
+   "frames": 12,
+   "samples": 11980,
+   "address": "C189",
+   "priority": 7
+  },
+  {
+   "id": 54,
+   "name": "保存进度",
+   "source_name": "保存进度",
+   "frames": 51,
+   "samples": 43130,
+   "address": "C193",
+   "priority": 7
+  },
+  {
+   "id": 55,
+   "name": "招魂计",
+   "source_name": "招魂计",
+   "frames": 61,
+   "samples": 51117,
+   "address": "C1B0",
+   "priority": 7
+  },
+  {
+   "id": 56,
+   "name": "景帝墓石机关",
+   "source_name": "景帝墓石机关",
+   "frames": 45,
+   "samples": 38338,
+   "address": "C1C6",
+   "priority": 7
+  },
+  {
+   "id": 57,
+   "name": "打开堤坝",
+   "source_name": "打开堤坝",
+   "frames": 218,
+   "samples": 176513,
+   "address": "C1E2",
+   "priority": 8
+  },
+  {
+   "id": 58,
+   "name": "我方被击倒",
+   "source_name": "我方被击倒",
+   "frames": 51,
+   "samples": 43130,
+   "address": "C1F5",
+   "priority": 8
+  },
+  {
+   "id": 59,
+   "name": "落雷",
+   "source_name": "落雷",
+   "frames": 105,
+   "samples": 86260,
+   "address": "C201",
+   "priority": 7
+  },
+  {
+   "id": 60,
+   "name": "开篇剑",
+   "source_name": "开篇剑",
+   "frames": 46,
+   "samples": 39136,
+   "address": "C227",
+   "priority": 21
+  },
+  {
+   "id": 61,
+   "name": "攻击失败",
+   "source_name": "攻击失败",
+   "frames": 15,
+   "samples": 14377,
+   "address": "C247",
+   "priority": 7
+  }
+ ]
+}

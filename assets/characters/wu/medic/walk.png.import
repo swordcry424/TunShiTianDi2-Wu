@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cbc62xclrkusq"
+path="res://.godot/imported/walk.png-997bf02dfc9726e049fd1582bcfed04a.image"
+
+[deps]
+
+source_file="res://assets/characters/wu/medic/walk.png"
+dest_files=["res://.godot/imported/walk.png-997bf02dfc9726e049fd1582bcfed04a.image"]
+
+[params]
+

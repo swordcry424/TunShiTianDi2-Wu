@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://fe77ijgkkykp"
+path="res://.godot/imported/marines.png-9c25c85aeb85065ad994698b725f31ab.image"
+
+[deps]
+
+source_file="res://assets/characters/wu/troops/marines.png"
+dest_files=["res://.godot/imported/marines.png-9c25c85aeb85065ad994698b725f31ab.image"]
+
+[params]
+

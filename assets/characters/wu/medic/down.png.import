@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://csumd0vm0c6m1"
+path="res://.godot/imported/down.png-b7b410f4d44a72c1e46834cdb3b2eb74.image"
+
+[deps]
+
+source_file="res://assets/characters/wu/medic/down.png"
+dest_files=["res://.godot/imported/down.png-b7b410f4d44a72c1e46834cdb3b2eb74.image"]
+
+[params]
+

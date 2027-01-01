@@ -1,0 +1,17 @@
+《诸葛孔明传》简繁体点阵字库
+
+简体中文取自《吞食天地 三国外传（修正版）》简体版（先锋卡通 + Necrosaro）。
+正體中文取自《吞食天地 三国外传（修正版）》繁体版（先锋卡通 + BonnyXie）。
+正文和人名区使用原始 16 点字模。两张卡带各自缺少的文字、标点及数字等从以下同规格字库补齐。
+补入的汉字在编译时按原版正文字面校准。简体字面高 14 点，正体字面高 15 点，字格均为 16 点。
+补充标点在编译时单独调整点阵，简繁共用相同笔形，保留原有全角、半角宽度。
+这些补字的许可仅适用于各自的补字来源。
+
+Taipei16（taipei16.bdf，COPYRIGHT "Public Domain"）
+https://ftp.kh.edu.tw/Linux/CLE/fonts/bitmap/taipeifont/
+
+Uni16m（uni16m.bdf，COPYRIGHT "Public Domain"）
+https://github.com/bluebat/uni16m
+
+简繁对照表由编译工具使用 OpenCC 转换数据和本项目词表生成。
+运行时无需读取 ROM、网络词典或用户输入的文本。

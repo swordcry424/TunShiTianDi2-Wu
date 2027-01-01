@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cudphyruje2qy"
+path="res://.godot/imported/walk.png-094796b94f71b4c613a9c28c63fc1336.image"
+
+[deps]
+
+source_file="res://assets/characters/wu/archer/walk.png"
+dest_files=["res://.godot/imported/walk.png-094796b94f71b4c613a9c28c63fc1336.image"]
+
+[params]
+

@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://game/rendering/crt_layer.gd" id="1_layer"]
+[ext_resource type="Shader" path="res://game/rendering/crt.gdshader" id="2_classic"]
+
+[sub_resource type="ShaderMaterial" id="Classic"]
+shader = ExtResource("2_classic")
+
+[node name="CrtLayer" type="CanvasLayer"]
+layer = 16
+visible = false
+script = ExtResource("1_layer")
+
+[node name="FullFrame" type="BackBufferCopy" parent="."]
+copy_mode = 2
+
+[node name="Filter" type="ColorRect" parent="."]
+material = SubResource("Classic")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2

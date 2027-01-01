@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://game/audio/bgm.gd" id="2"]
+[ext_resource type="Script" path="res://game/audio/sfx.gd" id="3"]
+
+[node name="Music" type="AudioStreamPlayer"]
+script = ExtResource("2")
+
+[node name="Effects" type="Node" parent="."]
+script = ExtResource("3")

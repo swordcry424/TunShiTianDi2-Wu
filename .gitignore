@@ -1,0 +1,6 @@
+.godot/
+override.cfg
+
+.DS_Store
+__pycache__/
+/assets/

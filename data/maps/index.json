@@ -1,0 +1,5163 @@
+[
+ {
+  "code": "00",
+  "fires": [],
+  "bank": 0,
+  "layers": "layers/00.png",
+  "source": 0,
+  "cycle": [
+   "motion/00.png",
+   2
+  ],
+  "name": "大地图 · 北部",
+  "key": "00",
+  "kind": 0,
+  "start": [
+   287,
+   123
+  ],
+  "fly": false,
+  "origin": [
+   0,
+   1020
+  ],
+  "grid": "grids/00.png",
+  "tiles": "tiles/00.png"
+ },
+ {
+  "code": "01",
+  "fires": [],
+  "bank": 0,
+  "layers": "layers/00.png",
+  "source": 0,
+  "cycle": [
+   "motion/00.png",
+   2
+  ],
+  "name": "大地图 · 南部",
+  "key": "00",
+  "kind": 0,
+  "start": [
+   311,
+   230
+  ],
+  "fly": false,
+  "origin": [
+   0,
+   1020
+  ],
+  "grid": "grids/00.png",
+  "tiles": "tiles/00.png"
+ },
+ {
+  "code": "02",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 2,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "徐州城",
+  "key": "02",
+  "kind": 1,
+  "start": [
+   10,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   16,
+   15
+  ],
+  "grid": "grids/02.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "4D",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 77,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "城内",
+  "key": "4D",
+  "kind": 1,
+  "start": [
+   16,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   144,
+   210
+  ],
+  "grid": "grids/4d.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "10",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 16,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "冀州城",
+  "key": "10",
+  "kind": 1,
+  "start": [
+   16,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   80,
+   15
+  ],
+  "grid": "grids/10.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "17",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 23,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "宛城",
+  "key": "17",
+  "kind": 1,
+  "start": [
+   16,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   144,
+   15
+  ],
+  "grid": "grids/17.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "8C",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 140,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "洛阳城",
+  "key": "8C",
+  "kind": 1,
+  "start": [
+   24,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   336,
+   1380
+  ],
+  "grid": "grids/8c.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "18",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 24,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "青州城",
+  "key": "18",
+  "kind": 1,
+  "start": [
+   15,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   208,
+   15
+  ],
+  "grid": "grids/18.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "1C",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 28,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "荆州城",
+  "key": "1C",
+  "kind": 1,
+  "start": [
+   24,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   256,
+   15
+  ],
+  "grid": "grids/1c.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "1D",
+  "fires": [],
+  "bank": 13,
+  "layers": "layers/1d.png",
+  "source": 29,
+  "cycle": [
+   "motion/1d.png",
+   16
+  ],
+  "name": "新野城",
+  "key": "1D",
+  "kind": 1,
+  "start": [
+   16,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   336,
+   15
+  ],
+  "grid": "grids/1d.png",
+  "tiles": "tiles/1d.png"
+ },
+ {
+  "code": "3B",
+  "fires": [],
+  "bank": 13,
+  "layers": "layers/1d.png",
+  "source": 59,
+  "cycle": [
+   "motion/1d.png",
+   16
+  ],
+  "name": "新野城",
+  "key": "3B",
+  "kind": 1,
+  "start": [
+   16,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   336,
+   75
+  ],
+  "grid": "grids/3b.png",
+  "tiles": "tiles/1d.png"
+ },
+ {
+  "code": "3C",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 60,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "新野城",
+  "key": "3C",
+  "kind": 1,
+  "start": [
+   24,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   400,
+   15
+  ],
+  "grid": "grids/3c.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "38",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 56,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "江夏城",
+  "key": "38",
+  "kind": 1,
+  "start": [
+   16,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   96,
+   75
+  ],
+  "grid": "grids/38.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "37",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 55,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "柴桑城",
+  "key": "37",
+  "kind": 1,
+  "start": [
+   24,
+   24
+  ],
+  "fly": false,
+  "origin": [
+   16,
+   75
+  ],
+  "grid": "grids/37.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "39",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 57,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "襄阳城",
+  "key": "39",
+  "kind": 1,
+  "start": [
+   16,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   160,
+   75
+  ],
+  "grid": "grids/39.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "41",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 65,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "夷陵城",
+  "key": "41",
+  "kind": 1,
+  "start": [
+   16,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   75
+  ],
+  "grid": "grids/41.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "42",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 66,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "南郡城",
+  "key": "42",
+  "kind": 1,
+  "start": [
+   16,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   400,
+   90
+  ],
+  "grid": "grids/42.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "44",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 68,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "樊城",
+  "key": "44",
+  "kind": 1,
+  "start": [
+   16,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   16,
+   150
+  ],
+  "grid": "grids/44.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "43",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 67,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "零陵城",
+  "key": "43",
+  "kind": 1,
+  "start": [
+   17,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   464,
+   90
+  ],
+  "grid": "grids/43.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "47",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 71,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "武陵城",
+  "key": "47",
+  "kind": 1,
+  "start": [
+   16,
+   29
+  ],
+  "fly": false,
+  "origin": [
+   208,
+   135
+  ],
+  "grid": "grids/47.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "46",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 70,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "桂阳城",
+  "key": "46",
+  "kind": 1,
+  "start": [
+   16,
+   18
+  ],
+  "fly": false,
+  "origin": [
+   144,
+   150
+  ],
+  "grid": "grids/46.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "45",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 69,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "长沙城",
+  "key": "45",
+  "kind": 1,
+  "start": [
+   16,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   80,
+   150
+  ],
+  "grid": "grids/45.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "4B",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 75,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "涪水城",
+  "key": "4B",
+  "kind": 1,
+  "start": [
+   16,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   16,
+   210
+  ],
+  "grid": "grids/4b.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "48",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 72,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "巴城",
+  "key": "48",
+  "kind": 1,
+  "start": [
+   16,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   336,
+   150
+  ],
+  "grid": "grids/48.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "49",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 73,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "越隽城",
+  "key": "49",
+  "kind": 1,
+  "start": [
+   16,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   400,
+   150
+  ],
+  "grid": "grids/49.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "4C",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 76,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "汉中城",
+  "key": "4C",
+  "kind": 1,
+  "start": [
+   16,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   80,
+   210
+  ],
+  "grid": "grids/4c.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "4A",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 74,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "雒城",
+  "key": "4A",
+  "kind": 1,
+  "start": [
+   16,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   464,
+   150
+  ],
+  "grid": "grids/4a.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "4E",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 78,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "成都城",
+  "key": "4E",
+  "kind": 1,
+  "start": [
+   16,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   272,
+   135
+  ],
+  "grid": "grids/4e.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "8D",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 141,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "安定城",
+  "key": "8D",
+  "kind": 1,
+  "start": [
+   16,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   272,
+   1395
+  ],
+  "grid": "grids/8d.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "91",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 145,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "南安城",
+  "key": "91",
+  "kind": 1,
+  "start": [
+   16,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   80,
+   1395
+  ],
+  "grid": "grids/91.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "8E",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 142,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "天水城",
+  "key": "8E",
+  "kind": 1,
+  "start": [
+   16,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   144,
+   1395
+  ],
+  "grid": "grids/8e.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "8F",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 143,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "陈仓城",
+  "key": "8F",
+  "kind": 1,
+  "start": [
+   16,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   208,
+   1395
+  ],
+  "grid": "grids/8f.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "90",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 144,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "鲁城",
+  "key": "90",
+  "kind": 1,
+  "start": [
+   16,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   16,
+   1395
+  ],
+  "grid": "grids/90.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "80",
+  "fires": [],
+  "bank": 1,
+  "layers": "layers/02.png",
+  "source": 128,
+  "cycle": [
+   "motion/02.png",
+   16
+  ],
+  "name": "长安城",
+  "key": "80",
+  "kind": 1,
+  "start": [
+   24,
+   24
+  ],
+  "fly": false,
+  "origin": [
+   416,
+   1380
+  ],
+  "grid": "grids/80.png",
+  "tiles": "tiles/02.png"
+ },
+ {
+  "code": "0D",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 13,
+  "cycle": [],
+  "name": "大殿",
+  "key": "0D",
+  "kind": 2,
+  "start": [
+   8,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   615
+  ],
+  "grid": "grids/0d.png",
+  "tiles": "tiles/0d.png"
+ },
+ {
+  "code": "16",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 22,
+  "cycle": [],
+  "name": "冀州大殿",
+  "key": "16",
+  "kind": 2,
+  "start": [
+   8,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   615
+  ],
+  "grid": "grids/0d.png",
+  "tiles": "tiles/16.png"
+ },
+ {
+  "code": "21",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 33,
+  "cycle": [],
+  "name": "荆州大殿",
+  "key": "21",
+  "kind": 2,
+  "start": [
+   15,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   555
+  ],
+  "grid": "grids/21.png",
+  "tiles": "tiles/0d.png"
+ },
+ {
+  "code": "22",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 34,
+  "cycle": [],
+  "name": "厅堂",
+  "key": "22",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   16,
+   915
+  ],
+  "grid": "grids/22.png",
+  "tiles": "tiles/22.png"
+ },
+ {
+  "code": "3F",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 63,
+  "cycle": [],
+  "name": "新野大殿",
+  "key": "3F",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   16,
+   915
+  ],
+  "grid": "grids/22.png",
+  "tiles": "tiles/22.png"
+ },
+ {
+  "code": "34",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 52,
+  "cycle": [],
+  "name": "襄阳大殿一层",
+  "key": "34",
+  "kind": 2,
+  "start": [
+   15,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   416,
+   615
+  ],
+  "grid": "grids/34.png",
+  "tiles": "tiles/0d.png"
+ },
+ {
+  "code": "35",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 53,
+  "cycle": [],
+  "name": "襄阳大殿二层",
+  "key": "35",
+  "kind": 3,
+  "start": [
+   8,
+   11
+  ],
+  "fly": false,
+  "origin": [
+   464,
+   615
+  ],
+  "grid": "grids/35.png",
+  "tiles": "tiles/35.png"
+ },
+ {
+  "code": "50",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 80,
+  "cycle": [],
+  "name": "江夏大殿",
+  "key": "50",
+  "kind": 2,
+  "start": [
+   15,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   368,
+   615
+  ],
+  "grid": "grids/21.png",
+  "tiles": "tiles/16.png"
+ },
+ {
+  "code": "3A",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 58,
+  "cycle": [],
+  "name": "柴桑宫殿",
+  "key": "3A",
+  "kind": 2,
+  "start": [
+   8,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   615
+  ],
+  "grid": "grids/0d.png",
+  "tiles": "tiles/16.png"
+ },
+ {
+  "code": "0E",
+  "fires": [],
+  "bank": 14,
+  "layers": "layers/0e.png",
+  "source": 14,
+  "cycle": [],
+  "name": "山寨营帐",
+  "key": "0E",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   32,
+   795
+  ],
+  "grid": "grids/0e.png",
+  "tiles": "tiles/0e.png"
+ },
+ {
+  "code": "5B",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 91,
+  "cycle": [],
+  "name": "大殿",
+  "key": "5B",
+  "kind": 2,
+  "start": [
+   8,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   615
+  ],
+  "grid": "grids/0d.png",
+  "tiles": "tiles/16.png"
+ },
+ {
+  "code": "9E",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 158,
+  "cycle": [],
+  "name": "桂阳大殿",
+  "key": "9E",
+  "kind": 2,
+  "start": [
+   8,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   615
+  ],
+  "grid": "grids/0d.png",
+  "tiles": "tiles/16.png"
+ },
+ {
+  "code": "92",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 146,
+  "cycle": [],
+  "name": "新野大殿",
+  "key": "92",
+  "kind": 2,
+  "start": [
+   8,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   615
+  ],
+  "grid": "grids/0d.png",
+  "tiles": "tiles/16.png"
+ },
+ {
+  "code": "93",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 147,
+  "cycle": [],
+  "name": "涪水大殿",
+  "key": "93",
+  "kind": 2,
+  "start": [
+   8,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   615
+  ],
+  "grid": "grids/0d.png",
+  "tiles": "tiles/16.png"
+ },
+ {
+  "code": "94",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 148,
+  "cycle": [],
+  "name": "汉中大殿",
+  "key": "94",
+  "kind": 2,
+  "start": [
+   8,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   615
+  ],
+  "grid": "grids/0d.png",
+  "tiles": "tiles/16.png"
+ },
+ {
+  "code": "95",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 149,
+  "cycle": [],
+  "name": "大殿",
+  "key": "95",
+  "kind": 2,
+  "start": [
+   8,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   615
+  ],
+  "grid": "grids/0d.png",
+  "tiles": "tiles/0d.png"
+ },
+ {
+  "code": "5C",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 92,
+  "cycle": [],
+  "name": "大殿",
+  "key": "5C",
+  "kind": 2,
+  "start": [
+   8,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   615
+  ],
+  "grid": "grids/0d.png",
+  "tiles": "tiles/0d.png"
+ },
+ {
+  "code": "86",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 134,
+  "cycle": [],
+  "name": "成都大殿",
+  "key": "86",
+  "kind": 2,
+  "start": [
+   8,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   615
+  ],
+  "grid": "grids/0d.png",
+  "tiles": "tiles/0d.png"
+ },
+ {
+  "code": "96",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 150,
+  "cycle": [],
+  "name": "大殿",
+  "key": "96",
+  "kind": 2,
+  "start": [
+   8,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   615
+  ],
+  "grid": "grids/0d.png",
+  "tiles": "tiles/0d.png"
+ },
+ {
+  "code": "97",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 151,
+  "cycle": [],
+  "name": "安定大殿",
+  "key": "97",
+  "kind": 2,
+  "start": [
+   8,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   615
+  ],
+  "grid": "grids/0d.png",
+  "tiles": "tiles/16.png"
+ },
+ {
+  "code": "98",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 152,
+  "cycle": [],
+  "name": "天水大殿",
+  "key": "98",
+  "kind": 2,
+  "start": [
+   8,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   615
+  ],
+  "grid": "grids/0d.png",
+  "tiles": "tiles/16.png"
+ },
+ {
+  "code": "99",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 153,
+  "cycle": [],
+  "name": "鲁城大殿",
+  "key": "99",
+  "kind": 2,
+  "start": [
+   8,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   615
+  ],
+  "grid": "grids/0d.png",
+  "tiles": "tiles/0d.png"
+ },
+ {
+  "code": "9A",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 154,
+  "cycle": [],
+  "name": "洛阳大殿",
+  "key": "9A",
+  "kind": 2,
+  "start": [
+   8,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   615
+  ],
+  "grid": "grids/0d.png",
+  "tiles": "tiles/0d.png"
+ },
+ {
+  "code": "06",
+  "fires": [],
+  "bank": 6,
+  "layers": "layers/06.png",
+  "source": 6,
+  "cycle": [],
+  "name": "周仓山寨",
+  "key": "06",
+  "kind": 6,
+  "start": [
+   24,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   16,
+   510
+  ],
+  "grid": "grids/06.png",
+  "tiles": "tiles/06.png"
+ },
+ {
+  "code": "09",
+  "fires": [],
+  "bank": 7,
+  "layers": "layers/09.png",
+  "source": 9,
+  "cycle": [],
+  "name": "关定庄",
+  "key": "09",
+  "kind": 6,
+  "start": [
+   8,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   735
+  ],
+  "grid": "grids/09.png",
+  "tiles": "tiles/09.png"
+ },
+ {
+  "code": "0A",
+  "fires": [],
+  "bank": 7,
+  "layers": "layers/09.png",
+  "source": 10,
+  "cycle": [
+   "motion/0a.png",
+   16
+  ],
+  "name": "村落",
+  "key": "0A",
+  "kind": 6,
+  "start": [
+   24,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   16,
+   735
+  ],
+  "grid": "grids/0a.png",
+  "tiles": "tiles/0a.png"
+ },
+ {
+  "code": "0B",
+  "fires": [],
+  "bank": 8,
+  "layers": "layers/0b.png",
+  "source": 11,
+  "cycle": [
+   "motion/0b.png",
+   16
+  ],
+  "name": "村落",
+  "key": "0B",
+  "kind": 6,
+  "start": [
+   24,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   80,
+   735
+  ],
+  "grid": "grids/0b.png",
+  "tiles": "tiles/0b.png"
+ },
+ {
+  "code": "0F",
+  "fires": [],
+  "bank": 7,
+  "layers": "layers/09.png",
+  "source": 15,
+  "cycle": [],
+  "name": "村落",
+  "key": "0F",
+  "kind": 6,
+  "start": [
+   32,
+   33
+  ],
+  "fly": false,
+  "origin": [
+   384,
+   480
+  ],
+  "grid": "grids/0f.png",
+  "tiles": "tiles/0f.png"
+ },
+ {
+  "code": "1B",
+  "fires": [],
+  "bank": 8,
+  "layers": "layers/1b.png",
+  "source": 27,
+  "cycle": [],
+  "name": "荥阳关",
+  "key": "1B",
+  "kind": 9,
+  "start": [
+   9,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   176,
+   555
+  ],
+  "grid": "grids/1b.png",
+  "tiles": "tiles/1b.png"
+ },
+ {
+  "code": "23",
+  "fires": [],
+  "bank": 7,
+  "layers": "layers/09.png",
+  "source": 35,
+  "cycle": [],
+  "name": "江夏村落",
+  "key": "23",
+  "kind": 6,
+  "start": [
+   32,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   288,
+   555
+  ],
+  "grid": "grids/23.png",
+  "tiles": "tiles/23.png"
+ },
+ {
+  "code": "24",
+  "fires": [],
+  "bank": 7,
+  "layers": "layers/09.png",
+  "source": 36,
+  "cycle": [],
+  "name": "江夏村落",
+  "key": "24",
+  "kind": 6,
+  "start": [
+   24,
+   33
+  ],
+  "fly": false,
+  "origin": [
+   464,
+   540
+  ],
+  "grid": "grids/24.png",
+  "tiles": "tiles/23.png"
+ },
+ {
+  "code": "25",
+  "fires": [],
+  "bank": 7,
+  "layers": "layers/09.png",
+  "source": 37,
+  "cycle": [
+   "motion/25.png",
+   16
+  ],
+  "name": "江夏村落",
+  "key": "25",
+  "kind": 6,
+  "start": [
+   32,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   368,
+   555
+  ],
+  "grid": "grids/25.png",
+  "tiles": "tiles/23.png"
+ },
+ {
+  "code": "26",
+  "fires": [],
+  "bank": 7,
+  "layers": "layers/09.png",
+  "source": 38,
+  "cycle": [],
+  "name": "柴桑东村",
+  "key": "26",
+  "kind": 6,
+  "start": [
+   32,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   336,
+   750
+  ],
+  "grid": "grids/26.png",
+  "tiles": "tiles/0a.png"
+ },
+ {
+  "code": "28",
+  "fires": [],
+  "bank": 15,
+  "layers": "layers/28.png",
+  "source": 40,
+  "cycle": [
+   "motion/28.png",
+   16
+  ],
+  "name": "邪马台村",
+  "key": "28",
+  "kind": 9,
+  "start": [
+   40,
+   33
+  ],
+  "fly": false,
+  "origin": [
+   16,
+   825
+  ],
+  "grid": "grids/28.png",
+  "tiles": "tiles/28.png"
+ },
+ {
+  "code": "15",
+  "fires": [],
+  "bank": 8,
+  "layers": "layers/0b.png",
+  "source": 21,
+  "cycle": [],
+  "name": "湖边村",
+  "key": "15",
+  "kind": 6,
+  "start": [
+   25,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   416,
+   750
+  ],
+  "grid": "grids/15.png",
+  "tiles": "tiles/15.png"
+ },
+ {
+  "code": "2C",
+  "fires": [],
+  "bank": 6,
+  "layers": "layers/06.png",
+  "source": 44,
+  "cycle": [],
+  "name": "山寨",
+  "key": "2C",
+  "kind": 6,
+  "start": [
+   8,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   208,
+   900
+  ],
+  "grid": "grids/2c.png",
+  "tiles": "tiles/06.png"
+ },
+ {
+  "code": "2D",
+  "fires": [],
+  "bank": 7,
+  "layers": "layers/09.png",
+  "source": 45,
+  "cycle": [],
+  "name": "蒋家村西山",
+  "key": "2D",
+  "kind": 6,
+  "start": [
+   16,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   112,
+   915
+  ],
+  "grid": "grids/2d.png",
+  "tiles": "tiles/09.png"
+ },
+ {
+  "code": "2F",
+  "fires": [],
+  "bank": 7,
+  "layers": "layers/09.png",
+  "source": 47,
+  "cycle": [
+   "motion/0a.png",
+   16
+  ],
+  "name": "村落",
+  "key": "2F",
+  "kind": 6,
+  "start": [
+   24,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   272,
+   1470
+  ],
+  "grid": "grids/2f.png",
+  "tiles": "tiles/0a.png"
+ },
+ {
+  "code": "9B",
+  "fires": [],
+  "bank": 7,
+  "layers": "layers/09.png",
+  "source": 155,
+  "cycle": [],
+  "name": "武陵村",
+  "key": "9B",
+  "kind": 6,
+  "start": [
+   24,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   336,
+   1470
+  ],
+  "grid": "grids/9b.png",
+  "tiles": "tiles/0f.png"
+ },
+ {
+  "code": "2E",
+  "fires": [],
+  "bank": 8,
+  "layers": "layers/0b.png",
+  "source": 46,
+  "cycle": [
+   "motion/0b.png",
+   16
+  ],
+  "name": "阳平关",
+  "key": "2E",
+  "kind": 6,
+  "start": [
+   8,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   464,
+   840
+  ],
+  "grid": "grids/2e.png",
+  "tiles": "tiles/0b.png"
+ },
+ {
+  "code": "30",
+  "fires": [],
+  "bank": 8,
+  "layers": "layers/1b.png",
+  "source": 48,
+  "cycle": [],
+  "name": "关隘",
+  "key": "30",
+  "kind": 9,
+  "start": [
+   8,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   128,
+   840
+  ],
+  "grid": "grids/30.png",
+  "tiles": "tiles/1b.png"
+ },
+ {
+  "code": "31",
+  "fires": [],
+  "bank": 11,
+  "layers": "layers/31.png",
+  "source": 49,
+  "cycle": [
+   "motion/31.png",
+   7
+  ],
+  "name": "巴关关外",
+  "key": "31",
+  "kind": 9,
+  "start": [
+   8,
+   33
+  ],
+  "fly": false,
+  "origin": [
+   272,
+   825
+  ],
+  "grid": "grids/31.png",
+  "tiles": "tiles/31.png"
+ },
+ {
+  "code": "32",
+  "fires": [],
+  "bank": 11,
+  "layers": "layers/31.png",
+  "source": 49,
+  "cycle": [
+   "motion/31.png",
+   7
+  ],
+  "name": "巴关",
+  "key": "32",
+  "kind": 9,
+  "start": [
+   8,
+   33
+  ],
+  "fly": false,
+  "origin": [
+   336,
+   825
+  ],
+  "grid": "grids/32.png",
+  "tiles": "tiles/31.png"
+ },
+ {
+  "code": "4F",
+  "fires": [],
+  "bank": 11,
+  "layers": "layers/31.png",
+  "source": 79,
+  "cycle": [],
+  "name": "关隘废墟",
+  "key": "4F",
+  "kind": 9,
+  "start": [
+   8,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   128,
+   840
+  ],
+  "grid": "grids/30.png",
+  "tiles": "tiles/4f.png"
+ },
+ {
+  "code": "82",
+  "fires": [],
+  "bank": 6,
+  "layers": "layers/06.png",
+  "source": 130,
+  "cycle": [],
+  "name": "街亭",
+  "key": "82",
+  "kind": 6,
+  "start": [
+   16,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   510
+  ],
+  "grid": "grids/82.png",
+  "tiles": "tiles/82.png"
+ },
+ {
+  "code": "57",
+  "fires": [],
+  "bank": 8,
+  "layers": "layers/0b.png",
+  "source": 87,
+  "cycle": [
+   "motion/0b.png",
+   16
+  ],
+  "name": "河坝",
+  "key": "57",
+  "kind": 6,
+  "start": [
+   32,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   416,
+   780
+  ],
+  "grid": "grids/57.png",
+  "tiles": "tiles/0b.png"
+ },
+ {
+  "code": "83",
+  "fires": [],
+  "bank": 7,
+  "layers": "layers/09.png",
+  "source": 131,
+  "cycle": [],
+  "name": "高老庄",
+  "key": "83",
+  "kind": 6,
+  "start": [
+   17,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   352,
+   1530
+  ],
+  "grid": "grids/83.png",
+  "tiles": "tiles/0f.png"
+ },
+ {
+  "code": "9D",
+  "fires": [],
+  "bank": 8,
+  "layers": "layers/0b.png",
+  "source": 157,
+  "cycle": [
+   "motion/0b.png",
+   16
+  ],
+  "name": "关隘",
+  "key": "9D",
+  "kind": 6,
+  "start": [
+   16,
+   9
+  ],
+  "fly": false,
+  "origin": [
+   336,
+   495
+  ],
+  "grid": "grids/9d.png",
+  "tiles": "tiles/0b.png"
+ },
+ {
+  "code": "84",
+  "fires": [],
+  "bank": 8,
+  "layers": "layers/0b.png",
+  "source": 132,
+  "cycle": [
+   "motion/0b.png",
+   16
+  ],
+  "name": "祁山",
+  "key": "84",
+  "kind": 6,
+  "start": [
+   8,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   288,
+   495
+  ],
+  "grid": "grids/84.png",
+  "tiles": "tiles/0b.png"
+ },
+ {
+  "code": "85",
+  "fires": [],
+  "bank": 8,
+  "layers": "layers/0b.png",
+  "source": 133,
+  "cycle": [],
+  "name": "五丈原",
+  "key": "85",
+  "kind": 6,
+  "start": [
+   16,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   464,
+   495
+  ],
+  "grid": "grids/85.png",
+  "tiles": "tiles/15.png"
+ },
+ {
+  "code": "9C",
+  "fires": [],
+  "bank": 8,
+  "layers": "layers/0b.png",
+  "source": 156,
+  "cycle": [
+   "motion/0b.png",
+   16
+  ],
+  "name": "葭萌关",
+  "key": "9C",
+  "kind": 6,
+  "start": [
+   8,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   400,
+   840
+  ],
+  "grid": "grids/9c.png",
+  "tiles": "tiles/0b.png"
+ },
+ {
+  "code": "07",
+  "fires": [],
+  "bank": 2,
+  "layers": "layers/07.png",
+  "source": 7,
+  "cycle": [],
+  "name": "店铺",
+  "key": "07",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   96,
+   615
+  ],
+  "grid": "grids/07.png",
+  "tiles": "tiles/07.png"
+ },
+ {
+  "code": "08",
+  "fires": [],
+  "bank": 2,
+  "layers": "layers/07.png",
+  "source": 8,
+  "cycle": [],
+  "name": "店铺",
+  "key": "08",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   192,
+   615
+  ],
+  "grid": "grids/08.png",
+  "tiles": "tiles/08.png"
+ },
+ {
+  "code": "13",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 19,
+  "cycle": [],
+  "name": "民居",
+  "key": "13",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   32,
+   675
+  ],
+  "grid": "grids/13.png",
+  "tiles": "tiles/13.png"
+ },
+ {
+  "code": "14",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 20,
+  "cycle": [],
+  "name": "民居",
+  "key": "14",
+  "kind": 3,
+  "start": [
+   8,
+   7
+  ],
+  "fly": false,
+  "origin": [
+   160,
+   675
+  ],
+  "grid": "grids/14.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "1E",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 30,
+  "cycle": [],
+  "name": "民居",
+  "key": "1E",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   675
+  ],
+  "grid": "grids/1e.png",
+  "tiles": "tiles/13.png"
+ },
+ {
+  "code": "19",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 25,
+  "cycle": [],
+  "name": "关羽房",
+  "key": "19",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   256,
+   615
+  ],
+  "grid": "grids/19.png",
+  "tiles": "tiles/19.png"
+ },
+ {
+  "code": "1A",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 26,
+  "cycle": [],
+  "name": "镇国寺",
+  "key": "1A",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   288,
+   615
+  ],
+  "grid": "grids/1a.png",
+  "tiles": "tiles/19.png"
+ },
+ {
+  "code": "1F",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 31,
+  "cycle": [],
+  "name": "客房",
+  "key": "1F",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   675
+  ],
+  "grid": "grids/1e.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "20",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 32,
+  "cycle": [],
+  "name": "冀州刘备房",
+  "key": "20",
+  "kind": 3,
+  "start": [
+   8,
+   7
+  ],
+  "fly": false,
+  "origin": [
+   160,
+   675
+  ],
+  "grid": "grids/14.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "29",
+  "fires": [],
+  "bank": 14,
+  "layers": "layers/29.png",
+  "source": 41,
+  "cycle": [],
+  "name": "邪马台民房",
+  "key": "29",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   336,
+   795
+  ],
+  "grid": "grids/29.png",
+  "tiles": "tiles/29.png"
+ },
+ {
+  "code": "2B",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 43,
+  "cycle": [],
+  "name": "民房",
+  "key": "2B",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   448,
+   675
+  ],
+  "grid": "grids/2b.png",
+  "tiles": "tiles/13.png"
+ },
+ {
+  "code": "33",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 51,
+  "cycle": [],
+  "name": "民居",
+  "key": "33",
+  "kind": 3,
+  "start": [
+   8,
+   9
+  ],
+  "fly": false,
+  "origin": [
+   128,
+   675
+  ],
+  "grid": "grids/33.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "6A",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 106,
+  "cycle": [],
+  "name": "茶商房",
+  "key": "6A",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   32,
+   2355
+  ],
+  "grid": "grids/1e.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "6B",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 107,
+  "cycle": [],
+  "name": "蒋琬家",
+  "key": "6B",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   675
+  ],
+  "grid": "grids/1e.png",
+  "tiles": "tiles/13.png"
+ },
+ {
+  "code": "6C",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 108,
+  "cycle": [],
+  "name": "鲁城仓库",
+  "key": "6C",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   480,
+   675
+  ],
+  "grid": "grids/6c.png",
+  "tiles": "tiles/22.png"
+ },
+ {
+  "code": "6D",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 109,
+  "cycle": [],
+  "name": "鲁城仓库",
+  "key": "6D",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   480,
+   705
+  ],
+  "grid": "grids/6d.png",
+  "tiles": "tiles/22.png"
+ },
+ {
+  "code": "6E",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 110,
+  "cycle": [],
+  "name": "赤松子家",
+  "key": "6E",
+  "kind": 3,
+  "start": [
+   7,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   32,
+   705
+  ],
+  "grid": "grids/6e.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "6F",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 111,
+  "cycle": [],
+  "name": "黄石公家",
+  "key": "6F",
+  "kind": 3,
+  "start": [
+   8,
+   9
+  ],
+  "fly": false,
+  "origin": [
+   32,
+   2325
+  ],
+  "grid": "grids/33.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "9F",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 159,
+  "cycle": [],
+  "name": "民居",
+  "key": "9F",
+  "kind": 3,
+  "start": [
+   8,
+   9
+  ],
+  "fly": false,
+  "origin": [
+   256,
+   675
+  ],
+  "grid": "grids/9f.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "03",
+  "fires": [
+   [
+    392,
+    42
+   ],
+   [
+    424,
+    42
+   ],
+   [
+    456,
+    42
+   ],
+   [
+    24,
+    90
+   ],
+   [
+    216,
+    90
+   ],
+   [
+    344,
+    122
+   ]
+  ],
+  "bank": 4,
+  "layers": "layers/03.png",
+  "source": 3,
+  "cycle": [
+   "motion/03.png",
+   2
+  ],
+  "name": "地图洞窟",
+  "key": "03",
+  "kind": 4,
+  "start": [
+   16,
+   9
+  ],
+  "fly": false,
+  "origin": [
+   32,
+   270
+  ],
+  "grid": "grids/03.png",
+  "tiles": "tiles/03.png"
+ },
+ {
+  "code": "04",
+  "fires": [],
+  "bank": 4,
+  "layers": "layers/03.png",
+  "source": 4,
+  "cycle": [],
+  "name": "徐州洞窟",
+  "key": "04",
+  "kind": 4,
+  "start": [
+   13,
+   48
+  ],
+  "fly": false,
+  "origin": [
+   128,
+   255
+  ],
+  "grid": "grids/04.png",
+  "tiles": "tiles/04.png"
+ },
+ {
+  "code": "11",
+  "fires": [],
+  "bank": 9,
+  "layers": "layers/11.png",
+  "source": 17,
+  "cycle": [
+   "motion/11.png",
+   16
+  ],
+  "name": "荆州秘道上层",
+  "key": "11",
+  "kind": 4,
+  "start": [
+   44,
+   12
+  ],
+  "fly": false,
+  "origin": [
+   208,
+   255
+  ],
+  "grid": "grids/11.png",
+  "tiles": "tiles/11.png"
+ },
+ {
+  "code": "12",
+  "fires": [],
+  "bank": 9,
+  "layers": "layers/11.png",
+  "source": 18,
+  "cycle": [],
+  "name": "荆州秘道下层",
+  "key": "12",
+  "kind": 4,
+  "start": [
+   24,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   208,
+   315
+  ],
+  "grid": "grids/12.png",
+  "tiles": "tiles/12.png"
+ },
+ {
+  "code": "2A",
+  "fires": [],
+  "bank": 16,
+  "layers": "layers/2a.png",
+  "source": 42,
+  "cycle": [
+   "motion/2a.png",
+   16
+  ],
+  "name": "硝石洞窟",
+  "key": "2A",
+  "kind": 4,
+  "start": [
+   55,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   336,
+   255
+  ],
+  "grid": "grids/2a.png",
+  "tiles": "tiles/2a.png"
+ },
+ {
+  "code": "36",
+  "fires": [],
+  "bank": 17,
+  "layers": "layers/36.png",
+  "source": 54,
+  "cycle": [
+   "motion/36.png",
+   3
+  ],
+  "name": "邪马台圣山",
+  "key": "36",
+  "kind": 12,
+  "start": [
+   80,
+   31
+  ],
+  "fly": false,
+  "origin": [
+   16,
+   1800
+  ],
+  "grid": "grids/36.png",
+  "tiles": "tiles/36.png"
+ },
+ {
+  "code": "27",
+  "fires": [],
+  "bank": 5,
+  "layers": "layers/27.png",
+  "source": 39,
+  "cycle": [
+   "motion/27.png",
+   16
+  ],
+  "name": "柴桑南水道",
+  "key": "27",
+  "kind": 5,
+  "start": [
+   11,
+   3
+  ],
+  "fly": false,
+  "origin": [
+   144,
+   375
+  ],
+  "grid": "grids/27.png",
+  "tiles": "tiles/27.png"
+ },
+ {
+  "code": "3E",
+  "fires": [],
+  "bank": 16,
+  "layers": "layers/2a.png",
+  "source": 62,
+  "cycle": [
+   "motion/3e.png",
+   16
+  ],
+  "name": "养由弓洞窟",
+  "key": "3E",
+  "kind": 4,
+  "start": [
+   26,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   240,
+   1605
+  ],
+  "grid": "grids/3e.png",
+  "tiles": "tiles/3e.png"
+ },
+ {
+  "code": "51",
+  "fires": [
+   [
+    408,
+    26
+   ],
+   [
+    472,
+    26
+   ],
+   [
+    536,
+    26
+   ],
+   [
+    600,
+    26
+   ],
+   [
+    664,
+    26
+   ],
+   [
+    728,
+    26
+   ],
+   [
+    40,
+    74
+   ],
+   [
+    280,
+    138
+   ],
+   [
+    328,
+    170
+   ],
+   [
+    520,
+    202
+   ],
+   [
+    600,
+    202
+   ],
+   [
+    40,
+    346
+   ],
+   [
+    424,
+    378
+   ],
+   [
+    648,
+    378
+   ],
+   [
+    728,
+    378
+   ]
+  ],
+  "bank": 4,
+  "layers": "layers/51.png",
+  "source": 81,
+  "cycle": [
+   "motion/51.png",
+   2
+  ],
+  "name": "樊城东洞窟",
+  "key": "51",
+  "kind": 8,
+  "start": [
+   24,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   32,
+   1875
+  ],
+  "grid": "grids/51.png",
+  "tiles": "tiles/51.png"
+ },
+ {
+  "code": "52",
+  "fires": [],
+  "bank": 9,
+  "layers": "layers/52.png",
+  "source": 82,
+  "cycle": [],
+  "name": "孟达洞窟",
+  "key": "52",
+  "kind": 8,
+  "start": [
+   24,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   128,
+   1875
+  ],
+  "grid": "grids/52.png",
+  "tiles": "tiles/52.png"
+ },
+ {
+  "code": "53",
+  "fires": [],
+  "bank": 4,
+  "layers": "layers/51.png",
+  "source": 83,
+  "cycle": [],
+  "name": "蒋家村洞窟",
+  "key": "53",
+  "kind": 8,
+  "start": [
+   16,
+   14
+  ],
+  "fly": false,
+  "origin": [
+   368,
+   1875
+  ],
+  "grid": "grids/53.png",
+  "tiles": "tiles/53.png"
+ },
+ {
+  "code": "54",
+  "fires": [],
+  "bank": 19,
+  "layers": "layers/54.png",
+  "source": 84,
+  "cycle": [],
+  "name": "景帝陵一层",
+  "key": "54",
+  "kind": 8,
+  "start": [
+   31,
+   36
+  ],
+  "fly": false,
+  "origin": [
+   32,
+   1935
+  ],
+  "grid": "grids/54.png",
+  "tiles": "tiles/54.png"
+ },
+ {
+  "code": "55",
+  "fires": [],
+  "bank": 19,
+  "layers": "layers/54.png",
+  "source": 85,
+  "cycle": [],
+  "name": "景帝陵二层",
+  "key": "55",
+  "kind": 8,
+  "start": [
+   40,
+   33
+  ],
+  "fly": false,
+  "origin": [
+   128,
+   1935
+  ],
+  "grid": "grids/55.png",
+  "tiles": "tiles/55.png"
+ },
+ {
+  "code": "56",
+  "fires": [],
+  "bank": 19,
+  "layers": "layers/54.png",
+  "source": 86,
+  "cycle": [],
+  "name": "景帝陵三层",
+  "key": "56",
+  "kind": 8,
+  "start": [
+   40,
+   33
+  ],
+  "fly": false,
+  "origin": [
+   256,
+   1935
+  ],
+  "grid": "grids/56.png",
+  "tiles": "tiles/54.png"
+ },
+ {
+  "code": "40",
+  "fires": [],
+  "bank": 4,
+  "layers": "layers/03.png",
+  "source": 64,
+  "cycle": [],
+  "name": "火药壶洞窟",
+  "key": "40",
+  "kind": 4,
+  "start": [
+   16,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   400,
+   1605
+  ],
+  "grid": "grids/40.png",
+  "tiles": "tiles/40.png"
+ },
+ {
+  "code": "5D",
+  "fires": [],
+  "bank": 16,
+  "layers": "layers/2a.png",
+  "source": 93,
+  "cycle": [],
+  "name": "兵粮洞窟",
+  "key": "5D",
+  "kind": 4,
+  "start": [
+   32,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   1695
+  ],
+  "grid": "grids/5d.png",
+  "tiles": "tiles/5d.png"
+ },
+ {
+  "code": "61",
+  "fires": [],
+  "bank": 16,
+  "layers": "layers/2a.png",
+  "source": 97,
+  "cycle": [
+   "motion/61.png",
+   16
+  ],
+  "name": "六甲天书洞窟",
+  "key": "61",
+  "kind": 4,
+  "start": [
+   40,
+   33
+  ],
+  "fly": false,
+  "origin": [
+   384,
+   1695
+  ],
+  "grid": "grids/61.png",
+  "tiles": "tiles/61.png"
+ },
+ {
+  "code": "67",
+  "fires": [],
+  "bank": 5,
+  "layers": "layers/27.png",
+  "source": 103,
+  "cycle": [],
+  "name": "石兵八阵",
+  "key": "67",
+  "kind": 5,
+  "start": [
+   64,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   176,
+   960
+  ],
+  "grid": "grids/67.png",
+  "tiles": "tiles/67.png"
+ },
+ {
+  "code": "66",
+  "fires": [],
+  "bank": 17,
+  "layers": "layers/36.png",
+  "source": 102,
+  "cycle": [],
+  "name": "山洞",
+  "key": "66",
+  "kind": 12,
+  "start": [
+   64,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   128,
+   2175
+  ],
+  "grid": "grids/66.png",
+  "tiles": "tiles/66.png"
+ },
+ {
+  "code": "65",
+  "fires": [],
+  "bank": 17,
+  "layers": "layers/36.png",
+  "source": 101,
+  "cycle": [],
+  "name": "斜谷",
+  "key": "65",
+  "kind": 12,
+  "start": [
+   24,
+   35
+  ],
+  "fly": false,
+  "origin": [
+   32,
+   2175
+  ],
+  "grid": "grids/65.png",
+  "tiles": "tiles/65.png"
+ },
+ {
+  "code": "68",
+  "fires": [],
+  "bank": 17,
+  "layers": "layers/36.png",
+  "source": 104,
+  "cycle": [],
+  "name": "蜀栈道",
+  "key": "68",
+  "kind": 12,
+  "start": [
+   40,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   208,
+   1815
+  ],
+  "grid": "grids/68.png",
+  "tiles": "tiles/68.png"
+ },
+ {
+  "code": "05",
+  "fires": [],
+  "bank": 5,
+  "layers": "layers/27.png",
+  "source": 5,
+  "cycle": [
+   "motion/27.png",
+   16
+  ],
+  "name": "博望坡",
+  "key": "05",
+  "kind": 5,
+  "start": [
+   23,
+   36
+  ],
+  "fly": false,
+  "origin": [
+   32,
+   375
+  ],
+  "grid": "grids/05.png",
+  "tiles": "tiles/27.png"
+ },
+ {
+  "code": "3D",
+  "fires": [],
+  "bank": 5,
+  "layers": "layers/27.png",
+  "source": 61,
+  "cycle": [
+   "motion/27.png",
+   16
+  ],
+  "name": "林地",
+  "key": "3D",
+  "kind": 5,
+  "start": [
+   16,
+   39
+  ],
+  "fly": false,
+  "origin": [
+   336,
+   360
+  ],
+  "grid": "grids/3d.png",
+  "tiles": "tiles/27.png"
+ },
+ {
+  "code": "0C",
+  "fires": [],
+  "bank": 2,
+  "layers": "layers/07.png",
+  "source": 12,
+  "cycle": [
+   "motion/0c.png",
+   2
+  ],
+  "name": "赤壁",
+  "key": "0C",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   32,
+   1620
+  ],
+  "grid": "grids/0c.png",
+  "tiles": "tiles/0c.png"
+ },
+ {
+  "code": "58",
+  "fires": [],
+  "bank": 19,
+  "layers": "layers/54.png",
+  "source": 88,
+  "cycle": [],
+  "name": "迷宫 · 未使用",
+  "key": "58",
+  "kind": 8,
+  "start": [
+   18,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   464,
+   1935
+  ],
+  "grid": "grids/58.png",
+  "tiles": "tiles/58.png"
+ },
+ {
+  "code": "59",
+  "fires": [],
+  "bank": 19,
+  "layers": "layers/54.png",
+  "source": 89,
+  "cycle": [],
+  "name": "迷宫 · 未使用",
+  "key": "59",
+  "kind": 8,
+  "start": [
+   8,
+   13
+  ],
+  "fly": false,
+  "origin": [
+   32,
+   2025
+  ],
+  "grid": "grids/59.png",
+  "tiles": "tiles/59.png"
+ },
+ {
+  "code": "5A",
+  "fires": [],
+  "bank": 19,
+  "layers": "layers/54.png",
+  "source": 90,
+  "cycle": [],
+  "name": "迷宫 · 未使用",
+  "key": "5A",
+  "kind": 8,
+  "start": [
+   8,
+   15
+  ],
+  "fly": true,
+  "origin": [
+   96,
+   2025
+  ],
+  "grid": "grids/5a.png",
+  "tiles": "tiles/5a.png"
+ },
+ {
+  "code": "5E",
+  "fires": [],
+  "bank": 5,
+  "layers": "layers/27.png",
+  "source": 94,
+  "cycle": [],
+  "name": "水道 · 未使用",
+  "key": "5E",
+  "kind": 5,
+  "start": [
+   11,
+   55
+  ],
+  "fly": false,
+  "origin": [
+   416,
+   360
+  ],
+  "grid": "grids/5e.png",
+  "tiles": "tiles/5e.png"
+ },
+ {
+  "code": "5F",
+  "fires": [],
+  "bank": 5,
+  "layers": "layers/27.png",
+  "source": 95,
+  "cycle": [],
+  "name": "森林 · 未使用",
+  "key": "5F",
+  "kind": 5,
+  "start": [
+   24,
+   5
+  ],
+  "fly": false,
+  "origin": [
+   256,
+   375
+  ],
+  "grid": "grids/5f.png",
+  "tiles": "tiles/67.png"
+ },
+ {
+  "code": "60",
+  "fires": [],
+  "bank": 4,
+  "layers": "layers/03.png",
+  "source": 96,
+  "cycle": [],
+  "name": "洞窟 · 未使用",
+  "key": "60",
+  "kind": 4,
+  "start": [
+   21,
+   24
+  ],
+  "fly": false,
+  "origin": [
+   320,
+   1605
+  ],
+  "grid": "grids/60.png",
+  "tiles": "tiles/04.png"
+ },
+ {
+  "code": "62",
+  "fires": [],
+  "bank": 17,
+  "layers": "layers/36.png",
+  "source": 101,
+  "cycle": [],
+  "name": "山 · 未使用",
+  "key": "62",
+  "kind": 12,
+  "start": [
+   24,
+   13
+  ],
+  "fly": false,
+  "origin": [
+   304,
+   2175
+  ],
+  "grid": "grids/62.png",
+  "tiles": "tiles/65.png"
+ },
+ {
+  "code": "63",
+  "fires": [],
+  "bank": 17,
+  "layers": "layers/36.png",
+  "source": 101,
+  "cycle": [],
+  "name": "湖 · 未使用",
+  "key": "63",
+  "kind": 12,
+  "start": [
+   21,
+   33
+  ],
+  "fly": false,
+  "origin": [
+   384,
+   2175
+  ],
+  "grid": "grids/63.png",
+  "tiles": "tiles/65.png"
+ },
+ {
+  "code": "64",
+  "fires": [],
+  "bank": 9,
+  "layers": "layers/52.png",
+  "source": 100,
+  "cycle": [],
+  "name": "未用 · 未使用",
+  "key": "64",
+  "kind": 8,
+  "start": [
+   8,
+   8
+  ],
+  "fly": true,
+  "origin": [
+   0,
+   1860
+  ],
+  "grid": "grids/64.png",
+  "tiles": "tiles/64.png"
+ },
+ {
+  "code": "69",
+  "fires": [],
+  "bank": 5,
+  "layers": "layers/27.png",
+  "source": 105,
+  "cycle": [
+   "motion/27.png",
+   16
+  ],
+  "name": "森林 · 未使用",
+  "key": "69",
+  "kind": 5,
+  "start": [
+   17,
+   15
+  ],
+  "fly": false,
+  "origin": [
+   16,
+   975
+  ],
+  "grid": "grids/69.png",
+  "tiles": "tiles/27.png"
+ },
+ {
+  "code": "81",
+  "fires": [],
+  "bank": 6,
+  "layers": "layers/06.png",
+  "source": 129,
+  "cycle": [],
+  "name": "大营 · 未使用",
+  "key": "81",
+  "kind": 6,
+  "start": [
+   32,
+   33
+  ],
+  "fly": false,
+  "origin": [
+   416,
+   1455
+  ],
+  "grid": "grids/81.png",
+  "tiles": "tiles/81.png"
+ },
+ {
+  "code": "P125-27",
+  "fires": [],
+  "bank": 4,
+  "layers": "layers/51.png",
+  "source": 83,
+  "cycle": [],
+  "name": "蒋家村洞窟 · 下层",
+  "key": "P125-27",
+  "kind": 8,
+  "start": [
+   15,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   432,
+   1875
+  ],
+  "grid": "grids/p125_27.png",
+  "tiles": "tiles/53.png"
+ },
+ {
+  "code": "P125-13",
+  "fires": [],
+  "bank": 9,
+  "layers": "layers/52.png",
+  "source": 82,
+  "cycle": [],
+  "name": "洞窟",
+  "key": "P125-13",
+  "kind": 8,
+  "start": [
+   23,
+   19
+  ],
+  "fly": false,
+  "origin": [
+   208,
+   1875
+  ],
+  "grid": "grids/p125_13.png",
+  "tiles": "tiles/52.png"
+ },
+ {
+  "code": "P125-18",
+  "fires": [],
+  "bank": 9,
+  "layers": "layers/52.png",
+  "source": 82,
+  "cycle": [],
+  "name": "洞窟",
+  "key": "P125-18",
+  "kind": 8,
+  "start": [
+   16,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   288,
+   1875
+  ],
+  "grid": "grids/p125_18.png",
+  "tiles": "tiles/52.png"
+ },
+ {
+  "code": "P37-1",
+  "fires": [],
+  "bank": 7,
+  "layers": "layers/09.png",
+  "source": 10,
+  "cycle": [
+   "motion/0a.png",
+   16
+  ],
+  "name": "村落",
+  "key": "P37-1",
+  "kind": 6,
+  "start": [
+   24,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   16,
+   555
+  ],
+  "grid": "grids/p37_1.png",
+  "tiles": "tiles/0a.png"
+ },
+ {
+  "code": "P37-5",
+  "fires": [],
+  "bank": 8,
+  "layers": "layers/0b.png",
+  "source": 11,
+  "cycle": [
+   "motion/0b.png",
+   16
+  ],
+  "name": "村落",
+  "key": "P37-5",
+  "kind": 6,
+  "start": [
+   24,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   80,
+   555
+  ],
+  "grid": "grids/p37_5.png",
+  "tiles": "tiles/0b.png"
+ },
+ {
+  "code": "P32-9",
+  "fires": [],
+  "bank": 7,
+  "layers": "layers/09.png",
+  "source": 10,
+  "cycle": [
+   "motion/0a.png",
+   16
+  ],
+  "name": "林地",
+  "key": "P32-9",
+  "kind": 6,
+  "start": [
+   18,
+   24
+  ],
+  "fly": false,
+  "origin": [
+   144,
+   480
+  ],
+  "grid": "grids/p32_9.png",
+  "tiles": "tiles/0a.png"
+ },
+ {
+  "code": "P49-9",
+  "fires": [],
+  "bank": 8,
+  "layers": "layers/0b.png",
+  "source": 21,
+  "cycle": [],
+  "name": "村落",
+  "key": "P49-9",
+  "kind": 6,
+  "start": [
+   24,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   144,
+   735
+  ],
+  "grid": "grids/p49_9.png",
+  "tiles": "tiles/15.png"
+ },
+ {
+  "code": "P49-18",
+  "fires": [],
+  "bank": 7,
+  "layers": "layers/09.png",
+  "source": 9,
+  "cycle": [],
+  "name": "山道",
+  "key": "P49-18",
+  "kind": 6,
+  "start": [
+   16,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   288,
+   735
+  ],
+  "grid": "grids/p49_18.png",
+  "tiles": "tiles/09.png"
+ },
+ {
+  "code": "P61-16",
+  "fires": [],
+  "bank": 6,
+  "layers": "layers/06.png",
+  "source": 44,
+  "cycle": [],
+  "name": "山寨",
+  "key": "P61-16",
+  "kind": 6,
+  "start": [
+   16,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   256,
+   915
+  ],
+  "grid": "grids/p61_16.png",
+  "tiles": "tiles/06.png"
+ },
+ {
+  "code": "P61-3",
+  "fires": [],
+  "bank": 7,
+  "layers": "layers/09.png",
+  "source": 47,
+  "cycle": [
+   "motion/0a.png",
+   16
+  ],
+  "name": "林地",
+  "key": "P61-3",
+  "kind": 6,
+  "start": [
+   24,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   48,
+   915
+  ],
+  "grid": "grids/p61_3.png",
+  "tiles": "tiles/0a.png"
+ },
+ {
+  "code": "P61-10",
+  "fires": [],
+  "bank": 7,
+  "layers": "layers/09.png",
+  "source": 45,
+  "cycle": [],
+  "name": "山道",
+  "key": "P61-10",
+  "kind": 6,
+  "start": [
+   8,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   160,
+   915
+  ],
+  "grid": "grids/p61_10.png",
+  "tiles": "tiles/09.png"
+ },
+ {
+  "code": "P60-20",
+  "fires": [],
+  "bank": 7,
+  "layers": "layers/09.png",
+  "source": 45,
+  "cycle": [],
+  "name": "村落",
+  "key": "P60-20",
+  "kind": 6,
+  "start": [
+   24,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   320,
+   900
+  ],
+  "grid": "grids/p60_20.png",
+  "tiles": "tiles/09.png"
+ },
+ {
+  "code": "P60-24",
+  "fires": [],
+  "bank": 7,
+  "layers": "layers/09.png",
+  "source": 15,
+  "cycle": [],
+  "name": "村落",
+  "key": "P60-24",
+  "kind": 6,
+  "start": [
+   16,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   384,
+   900
+  ],
+  "grid": "grids/p60_24.png",
+  "tiles": "tiles/0f.png"
+ },
+ {
+  "code": "P61-28",
+  "fires": [],
+  "bank": 8,
+  "layers": "layers/0b.png",
+  "source": 46,
+  "cycle": [
+   "motion/0b.png",
+   16
+  ],
+  "name": "关隘",
+  "key": "P61-28",
+  "kind": 6,
+  "start": [
+   15,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   448,
+   915
+  ],
+  "grid": "grids/p61_28.png",
+  "tiles": "tiles/0b.png"
+ },
+ {
+  "code": "P29-16",
+  "fires": [],
+  "bank": 5,
+  "layers": "layers/27.png",
+  "source": 61,
+  "cycle": [
+   "motion/27.png",
+   16
+  ],
+  "name": "森林",
+  "key": "P29-16",
+  "kind": 5,
+  "start": [
+   15,
+   7
+  ],
+  "fly": false,
+  "origin": [
+   256,
+   435
+  ],
+  "grid": "grids/p29_16.png",
+  "tiles": "tiles/27.png"
+ },
+ {
+  "code": "P25-16",
+  "fires": [],
+  "bank": 5,
+  "layers": "layers/27.png",
+  "source": 61,
+  "cycle": [
+   "motion/27.png",
+   16
+  ],
+  "name": "海岸",
+  "key": "P25-16",
+  "kind": 5,
+  "start": [
+   24,
+   5
+  ],
+  "fly": false,
+  "origin": [
+   256,
+   375
+  ],
+  "grid": "grids/5f.png",
+  "tiles": "tiles/27.png"
+ },
+ {
+  "code": "P65-5",
+  "fires": [],
+  "bank": 5,
+  "layers": "layers/27.png",
+  "source": 103,
+  "cycle": [],
+  "name": "山道",
+  "key": "P65-5",
+  "kind": 5,
+  "start": [
+   24,
+   18
+  ],
+  "fly": false,
+  "origin": [
+   80,
+   975
+  ],
+  "grid": "grids/p65_5.png",
+  "tiles": "tiles/67.png"
+ },
+ {
+  "code": "P41-20",
+  "fires": [],
+  "bank": 2,
+  "layers": "layers/07.png",
+  "source": 7,
+  "cycle": [],
+  "name": "训练所",
+  "key": "P41-20",
+  "kind": 2,
+  "start": [
+   16,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   320,
+   615
+  ],
+  "grid": "grids/p41_20.png",
+  "tiles": "tiles/07.png"
+ },
+ {
+  "code": "S41-2",
+  "fires": [],
+  "bank": 2,
+  "layers": "layers/07.png",
+  "source": 8,
+  "cycle": [],
+  "name": "编成所",
+  "key": "S41-2",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   32,
+   615
+  ],
+  "grid": "grids/s41_2.png",
+  "tiles": "tiles/08.png"
+ },
+ {
+  "code": "S41-4",
+  "fires": [],
+  "bank": 2,
+  "layers": "layers/07.png",
+  "source": 7,
+  "cycle": [],
+  "name": "店铺",
+  "key": "S41-4",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   64,
+   615
+  ],
+  "grid": "grids/s41_4.png",
+  "tiles": "tiles/07.png"
+ },
+ {
+  "code": "S41-6",
+  "fires": [],
+  "bank": 2,
+  "layers": "layers/07.png",
+  "source": 7,
+  "cycle": [],
+  "name": "馆驿",
+  "key": "S41-6",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   96,
+   615
+  ],
+  "grid": "grids/07.png",
+  "tiles": "tiles/07.png"
+ },
+ {
+  "code": "S41-8",
+  "fires": [],
+  "bank": 2,
+  "layers": "layers/07.png",
+  "source": 7,
+  "cycle": [],
+  "name": "营帐",
+  "key": "S41-8",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   128,
+   615
+  ],
+  "grid": "grids/0e.png",
+  "tiles": "tiles/07.png"
+ },
+ {
+  "code": "S41-10",
+  "fires": [],
+  "bank": 2,
+  "layers": "layers/07.png",
+  "source": 7,
+  "cycle": [],
+  "name": "道具店",
+  "key": "S41-10",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   160,
+   615
+  ],
+  "grid": "grids/s41_10.png",
+  "tiles": "tiles/07.png"
+ },
+ {
+  "code": "S41-12",
+  "fires": [],
+  "bank": 2,
+  "layers": "layers/07.png",
+  "source": 8,
+  "cycle": [],
+  "name": "店铺",
+  "key": "S41-12",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   192,
+   615
+  ],
+  "grid": "grids/08.png",
+  "tiles": "tiles/08.png"
+ },
+ {
+  "code": "S41-16",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 25,
+  "cycle": [],
+  "name": "关羽房",
+  "key": "S41-16",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   256,
+   615
+  ],
+  "grid": "grids/19.png",
+  "tiles": "tiles/19.png"
+ },
+ {
+  "code": "S41-18",
+  "fires": [],
+  "bank": 3,
+  "layers": "layers/0d.png",
+  "source": 26,
+  "cycle": [],
+  "name": "镇国寺",
+  "key": "S41-18",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   288,
+   615
+  ],
+  "grid": "grids/1a.png",
+  "tiles": "tiles/19.png"
+ },
+ {
+  "code": "S45-2",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 19,
+  "cycle": [],
+  "name": "民居",
+  "key": "S45-2",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   32,
+   675
+  ],
+  "grid": "grids/13.png",
+  "tiles": "tiles/13.png"
+ },
+ {
+  "code": "S45-4",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 19,
+  "cycle": [],
+  "name": "民居",
+  "key": "S45-4",
+  "kind": 3,
+  "start": [
+   8,
+   4
+  ],
+  "fly": false,
+  "origin": [
+   64,
+   675
+  ],
+  "grid": "grids/s45_4.png",
+  "tiles": "tiles/13.png"
+ },
+ {
+  "code": "S45-6",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 19,
+  "cycle": [],
+  "name": "民居",
+  "key": "S45-6",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   96,
+   675
+  ],
+  "grid": "grids/s45_6.png",
+  "tiles": "tiles/13.png"
+ },
+ {
+  "code": "S45-8",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 51,
+  "cycle": [],
+  "name": "民居",
+  "key": "S45-8",
+  "kind": 3,
+  "start": [
+   8,
+   9
+  ],
+  "fly": false,
+  "origin": [
+   128,
+   675
+  ],
+  "grid": "grids/33.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "S45-10",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 20,
+  "cycle": [],
+  "name": "民居",
+  "key": "S45-10",
+  "kind": 3,
+  "start": [
+   8,
+   7
+  ],
+  "fly": false,
+  "origin": [
+   160,
+   675
+  ],
+  "grid": "grids/14.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "S45-12",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 20,
+  "cycle": [],
+  "name": "民居",
+  "key": "S45-12",
+  "kind": 3,
+  "start": [
+   7,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   192,
+   675
+  ],
+  "grid": "grids/s45_12.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "S45-14",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 20,
+  "cycle": [],
+  "name": "民居",
+  "key": "S45-14",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   675
+  ],
+  "grid": "grids/1e.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "S45-16",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 30,
+  "cycle": [],
+  "name": "民居",
+  "key": "S45-16",
+  "kind": 3,
+  "start": [
+   8,
+   9
+  ],
+  "fly": false,
+  "origin": [
+   256,
+   675
+  ],
+  "grid": "grids/9f.png",
+  "tiles": "tiles/13.png"
+ },
+ {
+  "code": "S45-18",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 20,
+  "cycle": [],
+  "name": "民居",
+  "key": "S45-18",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   288,
+   675
+  ],
+  "grid": "grids/s45_18.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "S45-22",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 159,
+  "cycle": [],
+  "name": "民居",
+  "key": "S45-22",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   352,
+   675
+  ],
+  "grid": "grids/s45_22.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "S45-24",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 159,
+  "cycle": [],
+  "name": "民居",
+  "key": "S45-24",
+  "kind": 3,
+  "start": [
+   7,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   384,
+   675
+  ],
+  "grid": "grids/6e.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "S45-26",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 159,
+  "cycle": [],
+  "name": "民居",
+  "key": "S45-26",
+  "kind": 3,
+  "start": [
+   7,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   416,
+   675
+  ],
+  "grid": "grids/s45_26.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "S45-28",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 159,
+  "cycle": [],
+  "name": "民居",
+  "key": "S45-28",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   448,
+   675
+  ],
+  "grid": "grids/2b.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "S45-30",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 20,
+  "cycle": [],
+  "name": "民居",
+  "key": "S45-30",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   480,
+   675
+  ],
+  "grid": "grids/6c.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "S47-30",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 34,
+  "cycle": [],
+  "name": "民居",
+  "key": "S47-30",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   480,
+   705
+  ],
+  "grid": "grids/6d.png",
+  "tiles": "tiles/22.png"
+ },
+ {
+  "code": "S53-4",
+  "fires": [],
+  "bank": 14,
+  "layers": "layers/0e.png",
+  "source": 14,
+  "cycle": [],
+  "name": "营帐",
+  "key": "S53-4",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   64,
+   795
+  ],
+  "grid": "grids/s53_4.png",
+  "tiles": "tiles/0e.png"
+ },
+ {
+  "code": "S53-6",
+  "fires": [],
+  "bank": 14,
+  "layers": "layers/0e.png",
+  "source": 14,
+  "cycle": [],
+  "name": "营帐",
+  "key": "S53-6",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   96,
+   795
+  ],
+  "grid": "grids/s53_6.png",
+  "tiles": "tiles/0e.png"
+ },
+ {
+  "code": "S53-8",
+  "fires": [],
+  "bank": 14,
+  "layers": "layers/0e.png",
+  "source": 14,
+  "cycle": [],
+  "name": "营帐",
+  "key": "S53-8",
+  "kind": 2,
+  "start": [
+   7,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   128,
+   795
+  ],
+  "grid": "grids/s53_8.png",
+  "tiles": "tiles/0e.png"
+ },
+ {
+  "code": "V08-12-41",
+  "fires": [],
+  "bank": 2,
+  "layers": "layers/07.png",
+  "source": 8,
+  "cycle": [],
+  "name": "武器店",
+  "key": "V08-12-41",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   192,
+   615
+  ],
+  "grid": "grids/08.png",
+  "tiles": "tiles/08.png"
+ },
+ {
+  "code": "R53-16",
+  "fires": [],
+  "bank": 2,
+  "layers": "layers/07.png",
+  "source": 8,
+  "cycle": [],
+  "name": "武器店",
+  "key": "R53-16",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   256,
+   795
+  ],
+  "grid": "grids/08.png",
+  "tiles": "tiles/08.png"
+ },
+ {
+  "code": "R53-14",
+  "fires": [],
+  "bank": 2,
+  "layers": "layers/07.png",
+  "source": 7,
+  "cycle": [],
+  "name": "道具店",
+  "key": "R53-14",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   795
+  ],
+  "grid": "grids/s41_10.png",
+  "tiles": "tiles/07.png"
+ },
+ {
+  "code": "R53-10",
+  "fires": [],
+  "bank": 2,
+  "layers": "layers/07.png",
+  "source": 8,
+  "cycle": [],
+  "name": "编成所",
+  "key": "R53-10",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   160,
+   795
+  ],
+  "grid": "grids/s41_2.png",
+  "tiles": "tiles/08.png"
+ },
+ {
+  "code": "R53-12",
+  "fires": [],
+  "bank": 2,
+  "layers": "layers/07.png",
+  "source": 7,
+  "cycle": [],
+  "name": "馆驿",
+  "key": "R53-12",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   192,
+   795
+  ],
+  "grid": "grids/07.png",
+  "tiles": "tiles/07.png"
+ },
+ {
+  "code": "R45-20",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 30,
+  "cycle": [],
+  "name": "民居",
+  "key": "R45-20",
+  "kind": 3,
+  "start": [
+   8,
+   9
+  ],
+  "fly": false,
+  "origin": [
+   320,
+   675
+  ],
+  "grid": "grids/9f.png",
+  "tiles": "tiles/13.png"
+ },
+ {
+  "code": "R50-30",
+  "fires": [],
+  "bank": 2,
+  "layers": "layers/07.png",
+  "source": 7,
+  "cycle": [],
+  "name": "馆驿",
+  "key": "R50-30",
+  "kind": 2,
+  "start": [
+   8,
+   26
+  ],
+  "fly": false,
+  "origin": [
+   480,
+   735
+  ],
+  "grid": "grids/r50_30.png",
+  "tiles": "tiles/07.png"
+ },
+ {
+  "code": "V14-14-45",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 20,
+  "cycle": [],
+  "name": "民居",
+  "key": "V14-14-45",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   675
+  ],
+  "grid": "grids/1e.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "R53-18",
+  "fires": [],
+  "bank": 14,
+  "layers": "layers/29.png",
+  "source": 41,
+  "cycle": [],
+  "name": "民居",
+  "key": "R53-18",
+  "kind": 2,
+  "start": [
+   11,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   288,
+   795
+  ],
+  "grid": "grids/r53_18.png",
+  "tiles": "tiles/29.png"
+ },
+ {
+  "code": "R53-23",
+  "fires": [],
+  "bank": 14,
+  "layers": "layers/29.png",
+  "source": 41,
+  "cycle": [],
+  "name": "民居",
+  "key": "R53-23",
+  "kind": 2,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   368,
+   795
+  ],
+  "grid": "grids/r53_23.png",
+  "tiles": "tiles/29.png"
+ },
+ {
+  "code": "R47-8",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 20,
+  "cycle": [],
+  "name": "民居",
+  "key": "R47-8",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   128,
+   705
+  ],
+  "grid": "grids/1e.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "R47-12",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 31,
+  "cycle": [],
+  "name": "民居",
+  "key": "R47-12",
+  "kind": 3,
+  "start": [
+   8,
+   9
+  ],
+  "fly": false,
+  "origin": [
+   192,
+   705
+  ],
+  "grid": "grids/33.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "V0B-26-50",
+  "fires": [],
+  "bank": 8,
+  "layers": "layers/0b.png",
+  "source": 11,
+  "cycle": [
+   "motion/0b.png",
+   16
+  ],
+  "name": "村落",
+  "key": "V0B-26-50",
+  "kind": 6,
+  "start": [
+   25,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   416,
+   750
+  ],
+  "grid": "grids/15.png",
+  "tiles": "tiles/0b.png"
+ },
+ {
+  "code": "V1F-6-45",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 31,
+  "cycle": [],
+  "name": "民居",
+  "key": "V1F-6-45",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   96,
+   675
+  ],
+  "grid": "grids/s45_6.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "V2B-12-45",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 43,
+  "cycle": [],
+  "name": "民居",
+  "key": "V2B-12-45",
+  "kind": 3,
+  "start": [
+   7,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   192,
+   675
+  ],
+  "grid": "grids/s45_12.png",
+  "tiles": "tiles/13.png"
+ },
+ {
+  "code": "V2B-10-45",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 43,
+  "cycle": [],
+  "name": "民居",
+  "key": "V2B-10-45",
+  "kind": 3,
+  "start": [
+   8,
+   7
+  ],
+  "fly": false,
+  "origin": [
+   160,
+   675
+  ],
+  "grid": "grids/14.png",
+  "tiles": "tiles/13.png"
+ },
+ {
+  "code": "R47-24",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 43,
+  "cycle": [],
+  "name": "民居",
+  "key": "R47-24",
+  "kind": 3,
+  "start": [
+   8,
+   7
+  ],
+  "fly": false,
+  "origin": [
+   384,
+   705
+  ],
+  "grid": "grids/14.png",
+  "tiles": "tiles/13.png"
+ },
+ {
+  "code": "R47-26",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 20,
+  "cycle": [],
+  "name": "民居",
+  "key": "R47-26",
+  "kind": 3,
+  "start": [
+   7,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   416,
+   705
+  ],
+  "grid": "grids/6e.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "R47-20",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 43,
+  "cycle": [],
+  "name": "民居",
+  "key": "R47-20",
+  "kind": 3,
+  "start": [
+   8,
+   9
+  ],
+  "fly": false,
+  "origin": [
+   320,
+   705
+  ],
+  "grid": "grids/9f.png",
+  "tiles": "tiles/13.png"
+ },
+ {
+  "code": "R47-10",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 51,
+  "cycle": [],
+  "name": "民居",
+  "key": "R47-10",
+  "kind": 3,
+  "start": [
+   8,
+   9
+  ],
+  "fly": false,
+  "origin": [
+   160,
+   705
+  ],
+  "grid": "grids/33.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "R99-13",
+  "fires": [],
+  "bank": 7,
+  "layers": "layers/09.png",
+  "source": 47,
+  "cycle": [
+   "motion/0a.png",
+   16
+  ],
+  "name": "桂阳小村",
+  "key": "R99-13",
+  "kind": 6,
+  "start": [
+   32,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   192,
+   1470
+  ],
+  "grid": "grids/r99_13.png",
+  "tiles": "tiles/0a.png"
+ },
+ {
+  "code": "V1E-16-45",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 30,
+  "cycle": [],
+  "name": "民居",
+  "key": "V1E-16-45",
+  "kind": 3,
+  "start": [
+   8,
+   9
+  ],
+  "fly": false,
+  "origin": [
+   256,
+   675
+  ],
+  "grid": "grids/9f.png",
+  "tiles": "tiles/13.png"
+ },
+ {
+  "code": "R47-14",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 107,
+  "cycle": [],
+  "name": "蒋琬家",
+  "key": "R47-14",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   224,
+   705
+  ],
+  "grid": "grids/1e.png",
+  "tiles": "tiles/13.png"
+ },
+ {
+  "code": "V14-30-45",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 20,
+  "cycle": [],
+  "name": "民居",
+  "key": "V14-30-45",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   480,
+   675
+  ],
+  "grid": "grids/6c.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "R56-12",
+  "fires": [],
+  "bank": 8,
+  "layers": "layers/1b.png",
+  "source": 48,
+  "cycle": [],
+  "name": "关隘",
+  "key": "R56-12",
+  "kind": 9,
+  "start": [
+   24,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   176,
+   825
+  ],
+  "grid": "grids/r56_12.png",
+  "tiles": "tiles/1b.png"
+ },
+ {
+  "code": "R47-22",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 20,
+  "cycle": [],
+  "name": "民居",
+  "key": "R47-22",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   352,
+   705
+  ],
+  "grid": "grids/s45_22.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "V15-29-56",
+  "fires": [],
+  "bank": 8,
+  "layers": "layers/0b.png",
+  "source": 21,
+  "cycle": [],
+  "name": "关隘",
+  "key": "V15-29-56",
+  "kind": 6,
+  "start": [
+   8,
+   17
+  ],
+  "fly": false,
+  "origin": [
+   464,
+   840
+  ],
+  "grid": "grids/2e.png",
+  "tiles": "tiles/15.png"
+ },
+ {
+  "code": "V3D-16-25",
+  "fires": [],
+  "bank": 5,
+  "layers": "layers/27.png",
+  "source": 61,
+  "cycle": [
+   "motion/27.png",
+   16
+  ],
+  "name": "海岸",
+  "key": "V3D-16-25",
+  "kind": 5,
+  "start": [
+   24,
+   5
+  ],
+  "fly": false,
+  "origin": [
+   256,
+   375
+  ],
+  "grid": "grids/5f.png",
+  "tiles": "tiles/27.png"
+ },
+ {
+  "code": "R47-28",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 20,
+  "cycle": [],
+  "name": "吉平家",
+  "key": "R47-28",
+  "kind": 3,
+  "start": [
+   7,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   448,
+   705
+  ],
+  "grid": "grids/6e.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "R47-18",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 30,
+  "cycle": [],
+  "name": "民居",
+  "key": "R47-18",
+  "kind": 3,
+  "start": [
+   8,
+   9
+  ],
+  "fly": false,
+  "origin": [
+   288,
+   705
+  ],
+  "grid": "grids/9f.png",
+  "tiles": "tiles/13.png"
+ },
+ {
+  "code": "R47-4",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 106,
+  "cycle": [],
+  "name": "茶商家",
+  "key": "R47-4",
+  "kind": 3,
+  "start": [
+   7,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   64,
+   705
+  ],
+  "grid": "grids/6e.png",
+  "tiles": "tiles/14.png"
+ },
+ {
+  "code": "R47-6",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 30,
+  "cycle": [],
+  "name": "民居",
+  "key": "R47-6",
+  "kind": 3,
+  "start": [
+   8,
+   9
+  ],
+  "fly": false,
+  "origin": [
+   96,
+   705
+  ],
+  "grid": "grids/9f.png",
+  "tiles": "tiles/13.png"
+ },
+ {
+  "code": "R34-6",
+  "fires": [],
+  "bank": 7,
+  "layers": "layers/09.png",
+  "source": 9,
+  "cycle": [],
+  "name": "村落",
+  "key": "R34-6",
+  "kind": 6,
+  "start": [
+   24,
+   16
+  ],
+  "fly": false,
+  "origin": [
+   80,
+   510
+  ],
+  "grid": "grids/r34_6.png",
+  "tiles": "tiles/09.png"
+ },
+ {
+  "code": "R103-26",
+  "fires": [],
+  "bank": 8,
+  "layers": "layers/0b.png",
+  "source": 11,
+  "cycle": [
+   "motion/0b.png",
+   16
+  ],
+  "name": "村落",
+  "key": "R103-26",
+  "kind": 6,
+  "start": [
+   32,
+   25
+  ],
+  "fly": false,
+  "origin": [
+   400,
+   1530
+  ],
+  "grid": "grids/r103_26.png",
+  "tiles": "tiles/0b.png"
+ },
+ {
+  "code": "R103-14",
+  "fires": [],
+  "bank": 8,
+  "layers": "layers/0b.png",
+  "source": 11,
+  "cycle": [
+   "motion/0b.png",
+   16
+  ],
+  "name": "村落",
+  "key": "R103-14",
+  "kind": 6,
+  "start": [
+   25,
+   26
+  ],
+  "fly": false,
+  "origin": [
+   208,
+   1530
+  ],
+  "grid": "grids/r103_14.png",
+  "tiles": "tiles/0b.png"
+ },
+ {
+  "code": "V3E-20-107",
+  "fires": [],
+  "bank": 16,
+  "layers": "layers/2a.png",
+  "source": 62,
+  "cycle": [
+   "motion/3e.png",
+   16
+  ],
+  "name": "养由弓洞窟",
+  "key": "V3E-20-107",
+  "kind": 4,
+  "start": [
+   21,
+   24
+  ],
+  "fly": false,
+  "origin": [
+   320,
+   1605
+  ],
+  "grid": "grids/60.png",
+  "tiles": "tiles/3e.png"
+ },
+ {
+  "code": "R108-30",
+  "fires": [],
+  "bank": 4,
+  "layers": "layers/03.png",
+  "source": 64,
+  "cycle": [],
+  "name": "火药壶洞窟",
+  "key": "R108-30",
+  "kind": 4,
+  "start": [
+   21,
+   24
+  ],
+  "fly": false,
+  "origin": [
+   464,
+   1605
+  ],
+  "grid": "grids/r108_30.png",
+  "tiles": "tiles/40.png"
+ },
+ {
+  "code": "V9F-28-45",
+  "fires": [],
+  "bank": 10,
+  "layers": "layers/22.png",
+  "source": 159,
+  "cycle": [],
+  "name": "民居",
+  "key": "V9F-28-45",
+  "kind": 3,
+  "start": [
+   8,
+   8
+  ],
+  "fly": false,
+  "origin": [
+   448,
+   675
+  ],
+  "grid": "grids/2b.png",
+  "tiles": "tiles/14.png"
+ }
+]

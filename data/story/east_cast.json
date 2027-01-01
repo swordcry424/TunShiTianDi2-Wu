@@ -1,0 +1,399 @@
+{
+ "officers": {
+  "sun": {
+   "name": "孙权",
+   "weapon": "剑",
+   "walkKey": "E7",
+   "battleKey": "13",
+   "body": "孙权",
+   "combat": "袁术",
+   "faceSource": "一代 87",
+   "hp": 9999,
+   "strength": 190,
+   "iq": 222,
+   "speed": 178,
+   "sp": 144,
+   "gear": [
+    274,
+    43,
+    73,
+    308,
+    78,
+    81
+   ],
+   "loot": 30,
+   "terrain": 0
+  },
+  "yu": {
+   "name": "周瑜",
+   "weapon": "剑",
+   "walkKey": "EF",
+   "battleKey": "EF",
+   "body": "周瑜",
+   "combat": "周瑜",
+   "faceSource": "二代 EF",
+   "hp": 9800,
+   "strength": 185,
+   "iq": 240,
+   "speed": 120,
+   "sp": 144,
+   "gear": [
+    57,
+    42,
+    73,
+    74,
+    0,
+    81
+   ],
+   "loot": 26,
+   "terrain": 3
+  },
+  "su": {
+   "name": "鲁肃",
+   "weapon": "剑",
+   "walkKey": "EE",
+   "battleKey": "EE",
+   "body": "鲁肃",
+   "combat": "鲁肃",
+   "faceSource": "二代 EE",
+   "hp": 9600,
+   "strength": 105,
+   "iq": 235,
+   "speed": 65,
+   "sp": 144,
+   "gear": [
+    56,
+    43,
+    73,
+    74,
+    78,
+    82
+   ],
+   "loot": 27,
+   "terrain": 3
+  },
+  "meng": {
+   "name": "吕蒙",
+   "weapon": "剑",
+   "walkKey": "EA",
+   "battleKey": "14",
+   "body": "吕蒙",
+   "combat": "雷薄",
+   "faceSource": "一代 204",
+   "hp": 9800,
+   "strength": 180,
+   "iq": 225,
+   "speed": 120,
+   "sp": 144,
+   "gear": [
+    33,
+    41,
+    72,
+    308,
+    83,
+    82
+   ],
+   "loot": 28,
+   "terrain": 3
+  },
+  "lu": {
+   "name": "陆逊",
+   "weapon": "剑",
+   "walkKey": "18",
+   "battleKey": "18",
+   "body": "张勋",
+   "combat": "张勋",
+   "faceSource": "本次定稿 · 新版",
+   "hp": 9800,
+   "strength": 178,
+   "iq": 246,
+   "speed": 188,
+   "sp": 144,
+   "gear": [
+    57,
+    42,
+    73,
+    308,
+    0,
+    81
+   ],
+   "loot": 28,
+   "terrain": 2
+  },
+  "gan": {
+   "name": "甘宁",
+   "weapon": "斧",
+   "walkKey": "2C",
+   "battleKey": "2C",
+   "body": "魏延",
+   "combat": "魏延",
+   "faceSource": "本次定稿 · 上一版",
+   "hp": 9800,
+   "strength": 230,
+   "iq": 135,
+   "speed": 165,
+   "sp": 48,
+   "gear": [
+    282,
+    43,
+    72,
+    74,
+    83,
+    81
+   ],
+   "loot": 29,
+   "terrain": 3
+  },
+  "zhou": {
+   "name": "周泰",
+   "weapon": "剑",
+   "walkKey": "E5",
+   "battleKey": "E5",
+   "body": "周泰",
+   "combat": "周泰",
+   "faceSource": "本次定稿 · 上一版",
+   "hp": 9800,
+   "strength": 205,
+   "iq": 130,
+   "speed": 100,
+   "sp": 48,
+   "gear": [
+    272,
+    43,
+    73,
+    308,
+    83,
+    81
+   ],
+   "loot": 30,
+   "terrain": 3
+  },
+  "ci": {
+   "name": "太史慈",
+   "weapon": "枪",
+   "walkKey": "EB",
+   "battleKey": "EB",
+   "body": "太史慈",
+   "combat": "太史慈",
+   "faceSource": "二代 EB",
+   "hp": 9800,
+   "strength": 235,
+   "iq": 115,
+   "speed": 165,
+   "sp": 0,
+   "gear": [
+    67,
+    43,
+    73,
+    308,
+    83,
+    81
+   ],
+   "loot": 25,
+   "terrain": 0
+  },
+  "ding": {
+   "name": "丁奉",
+   "weapon": "剑",
+   "walkKey": "3C",
+   "battleKey": "3C",
+   "body": "贾诩",
+   "combat": "贾诩",
+   "faceSource": "本次定稿 · 新版",
+   "hp": 9600,
+   "strength": 220,
+   "iq": 158,
+   "speed": 202,
+   "sp": 48,
+   "gear": [
+    57,
+    42,
+    73,
+    74,
+    0,
+    82
+   ],
+   "loot": 26,
+   "terrain": 2
+  },
+  "cheng": {
+   "name": "程普",
+   "weapon": "剑",
+   "walkKey": "22",
+   "battleKey": "22",
+   "body": "田丰",
+   "combat": "田丰",
+   "faceSource": "本次定稿 · 三老将",
+   "hp": 9800,
+   "strength": 208,
+   "iq": 186,
+   "speed": 138,
+   "sp": 40,
+   "gear": [
+    33,
+    41,
+    48,
+    308,
+    83,
+    81
+   ],
+   "loot": 27,
+   "terrain": 3
+  },
+  "han": {
+   "name": "韩当",
+   "weapon": "枪",
+   "walkKey": "6C",
+   "battleKey": "6C",
+   "body": "夏侯惇",
+   "combat": "夏侯惇",
+   "faceSource": "本次定稿 · 三老将",
+   "hp": 9600,
+   "strength": 212,
+   "iq": 150,
+   "speed": 154,
+   "sp": 48,
+   "gear": [
+    290,
+    43,
+    72,
+    74,
+    83,
+    81
+   ],
+   "loot": 25,
+   "terrain": 3
+  },
+  "huang": {
+   "name": "黄盖",
+   "weapon": "剑",
+   "walkKey": "E4",
+   "battleKey": "E4",
+   "body": "黄盖",
+   "combat": "黄盖",
+   "faceSource": "本次定稿 · 三老将",
+   "hp": 9800,
+   "strength": 210,
+   "iq": 135,
+   "speed": 115,
+   "sp": 48,
+   "gear": [
+    33,
+    43,
+    73,
+    74,
+    0,
+    81
+   ],
+   "loot": 28,
+   "terrain": 3
+  },
+  "fang": {
+   "name": "郝普",
+   "weapon": "剑",
+   "walkKey": "fang",
+   "battleKey": "fang",
+   "gearKey": "29",
+   "body": "秋风五丈原 2.87 · 40 行走",
+   "combat": "秋风五丈原 2.87 · 40 佩剑",
+   "faceSource": "秋风五丈原 2.87 · 陆凯 F0",
+   "hp": 9600,
+   "strength": 140,
+   "iq": 226,
+   "speed": 167,
+   "sp": 144,
+   "gear": [
+    57,
+    43,
+    73,
+    74,
+    78,
+    82
+   ],
+   "loot": 26,
+   "terrain": 2
+  }
+ },
+ "companies": {
+  "outrider": {
+   "id": 252,
+   "hp": 9000,
+   "strength": 200,
+   "iq": 127,
+   "speed": 188,
+   "loot": 25,
+   "gear": [
+    66,
+    42,
+    73,
+    74,
+    0,
+    81
+   ]
+  },
+  "archer": {
+   "id": 253,
+   "hp": 8600,
+   "strength": 198,
+   "iq": 140,
+   "speed": 174,
+   "loot": 27,
+   "gear": [
+    299,
+    42,
+    73,
+    74,
+    0,
+    82
+   ]
+  },
+  "hunter": {
+   "id": 254,
+   "hp": 9150,
+   "strength": 210,
+   "iq": 125,
+   "speed": 165,
+   "loot": 24,
+   "gear": [
+    279,
+    43,
+    72,
+    74,
+    0,
+    81
+   ]
+  },
+  "marines": {
+   "id": 255,
+   "hp": 9200,
+   "strength": 209,
+   "iq": 150,
+   "speed": 160,
+   "loot": 29,
+   "gear": [
+    301,
+    43,
+    73,
+    74,
+    83,
+    0
+   ]
+  },
+  "guard": {
+   "id": 252,
+   "hp": 9400,
+   "strength": 204,
+   "iq": 159,
+   "speed": 140,
+   "loot": 30,
+   "gear": [
+    35,
+    42,
+    72,
+    308,
+    83,
+    0
+   ]
+  }
+ }
+}

@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://umkgipwnqdvj"
+path="res://.godot/imported/down.png-a35c40809ce0ac189b5f8041b6da862b.image"
+
+[deps]
+
+source_file="res://assets/characters/wu/archer/down.png"
+dest_files=["res://.godot/imported/down.png-a35c40809ce0ac189b5f8041b6da862b.image"]
+
+[params]
+

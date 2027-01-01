@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://cp75ayoaoy64v"
+path="res://.godot/imported/guards.png-1e3728815394b7529eef11eb94d6cd1a.image"
+
+[deps]
+
+source_file="res://assets/characters/wu/troops/guards.png"
+dest_files=["res://.godot/imported/guards.png-1e3728815394b7529eef11eb94d6cd1a.image"]
+
+[params]
+
