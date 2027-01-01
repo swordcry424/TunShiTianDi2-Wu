@@ -8,6 +8,8 @@
 
 [在线攻略和地图](https://swordcry424.github.io/TunShiTianDi2-Wu/) · [按物品、敌将或战役查掉落](https://swordcry424.github.io/TunShiTianDi2-Wu/drops.html) · [下载手机 PDF 和离线攻略包](https://github.com/swordcry424/TunShiTianDi2-Wu/releases/tag/guide-20270101)
 
+[平吴篇和自动刷装备图解](https://swordcry424.github.io/TunShiTianDi2-Wu/play.html)　战斗中按 G 选择本场能掉落的装备，再按 G 开始自动重试。可多选，刷到任一件即停。G 键冲突时改用 F3。中途按 G 或返回键可接管。重试放弃当前战果，掉率不变，确认战果后请手动存档。
+
 手机攻略共 477 页。平吴篇从第 136 页开始，计策见第 212 页，军师学习表见第 231 页，配装比较见第 248 页，装备图鉴见第 305 页，敌阵与掉落见第 428 页。攻略含剧情及结局。
 
 ## 开始游戏
