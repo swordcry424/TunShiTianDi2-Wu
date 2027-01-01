@@ -4,6 +4,12 @@
 
 本仓库发布 2027 年 1 月 1 日玩家改版源码。第六章结尾接入重写的第七章，计策和装备调整在相应章节生效。详见[改版说明](CHANGES.md)。
 
+## 游戏攻略
+
+[在线攻略和地图](https://swordcry424.github.io/TunShiTianDi2-Wu/) · [按物品、敌将或战役查掉落](https://swordcry424.github.io/TunShiTianDi2-Wu/drops.html) · [下载手机 PDF 和离线攻略包](https://github.com/swordcry424/TunShiTianDi2-Wu/releases/tag/guide-20270101)
+
+手机攻略共 477 页。平吴篇从第 136 页开始，计策见第 212 页，军师学习表见第 231 页，配装比较见第 248 页，装备图鉴见第 305 页，敌阵与掉落见第 428 页。攻略含剧情及结局。
+
 ## 开始游戏
 
 Windows x64 请先完整解压，在同一个文件夹保留 TS2-Wu.exe 和 TS2-Wu.pck，双击程序启动。安卓 7.0 以上的 ARM64 设备安装 APK 后横屏游玩。发行包不含个人存档。
